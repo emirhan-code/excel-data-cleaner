@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.pyc
+# Cleaner output (generated)
+cleaned_*.xlsx
+cleaned_*.summary.txt
+.pytest_cache/
+.env
